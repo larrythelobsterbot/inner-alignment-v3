@@ -1,0 +1,1139 @@
+<!DOCTYPE html>
+<html lang="en-AU">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Ann-Marie | Inner Alignment Psychology</title>
+  <meta name="description" content="Learn about Ann-Marie's trauma-informed approach to therapy at Inner Alignment Psychology, Brisbane. Evidence-based, collaborative, and somatic-integrated care.">
+
+  <!-- Open Graph -->
+  <meta property="og:title" content="About Ann-Marie | Inner Alignment Psychology">
+  <meta property="og:description" content="A trauma-informed space for personal reclamation and psychological alignment.">
+  <meta property="og:type" content="website">
+  <meta property="og:image" content="./assets/about-room.jpg">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Manrope:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            plaster: '#EAE6DF',
+            surface: '#F4F1EB',
+            ink: '#1C1B1A',
+            taupe: '#827C75',
+            olive: '#6B7F4E',
+            trunk: '#8B6B4A',
+          },
+          fontFamily: {
+            serif: ['"Instrument Serif"', 'Georgia', 'serif'],
+            sans: ['"Manrope"', 'system-ui', 'sans-serif'],
+          },
+        },
+      },
+    }
+  </script>
+
+  <style>
+    /* ─── Base ──────────────────────────────────────────── */
+    *, *::before, *::after { margin: 0; padding: 0; box-sizing: border-box; }
+
+    html {
+      scroll-behavior: smooth;
+      -webkit-font-smoothing: antialiased;
+      -moz-osx-font-smoothing: grayscale;
+    }
+
+    body {
+      font-family: 'Manrope', system-ui, sans-serif;
+      background: #EAE6DF;
+      color: #1C1B1A;
+      overflow-x: hidden;
+      cursor: none;
+    }
+
+    /* ─── Custom Cursor ────────────────────────────────── */
+    .cursor-dot {
+      position: fixed;
+      top: 0; left: 0;
+      width: 8px; height: 8px;
+      background: #6B7F4E;
+      border-radius: 50%;
+      pointer-events: none;
+      z-index: 9999;
+      transform: translate(-50%, -50%);
+      mix-blend-mode: normal;
+    }
+
+    .cursor-ring {
+      position: fixed;
+      top: 0; left: 0;
+      width: 40px; height: 40px;
+      border: 1px solid #6B7F4E;
+      border-radius: 50%;
+      pointer-events: none;
+      z-index: 9998;
+      transform: translate(-50%, -50%);
+      transition: width 0.3s cubic-bezier(0.16, 1, 0.3, 1),
+                  height 0.3s cubic-bezier(0.16, 1, 0.3, 1),
+                  background 0.3s cubic-bezier(0.16, 1, 0.3, 1),
+                  border-color 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .cursor-ring.expanded {
+      width: 64px;
+      height: 64px;
+      border-color: #6B7F4E;
+    }
+
+    .cursor-ring.image-hover {
+      width: 80px;
+      height: 80px;
+      background: #1C1B1A;
+      border-color: #1C1B1A;
+    }
+
+    .cursor-ring-text {
+      font-family: 'Manrope', sans-serif;
+      font-size: 9px;
+      font-weight: 600;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: #F4F1EB;
+      opacity: 0;
+      transition: opacity 0.3s ease;
+    }
+
+    .cursor-ring.image-hover .cursor-ring-text {
+      opacity: 1;
+    }
+
+    @media (hover: none), (pointer: coarse) {
+      .cursor-dot, .cursor-ring { display: none !important; }
+      body { cursor: auto; }
+      body * { cursor: auto !important; }
+    }
+
+    /* ─── Noise Overlay ────────────────────────────────── */
+    .noise-overlay {
+      position: fixed;
+      inset: 0;
+      z-index: 9990;
+      pointer-events: none;
+      opacity: 0.25;
+    }
+
+    /* ─── Giant Background Typography ──────────────────── */
+    .bg-text {
+      position: fixed;
+      top: 50%;
+      left: 50%;
+      transform: translate(-50%, -50%);
+      font-family: 'Instrument Serif', serif;
+      font-size: 20vw;
+      color: #1C1B1A;
+      opacity: 0.02;
+      pointer-events: none;
+      z-index: 0;
+      white-space: nowrap;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      will-change: transform;
+    }
+
+    /* ─── Decorative Markers ───────────────────────────── */
+    .deco-plus,
+    .deco-star {
+      position: fixed;
+      pointer-events: none;
+      z-index: 1;
+      font-family: 'Manrope', sans-serif;
+      color: rgba(28, 27, 26, 0.06);
+      font-weight: 300;
+    }
+
+    .deco-plus {
+      top: 15%;
+      right: 8%;
+      font-size: 80px;
+    }
+
+    .deco-star {
+      bottom: 20%;
+      left: 5%;
+      font-size: 60px;
+    }
+
+    @keyframes slow-spin {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+
+    .deco-star {
+      animation: slow-spin 30s linear infinite;
+    }
+
+    /* ─── Header ───────────────────────────────────────── */
+    .site-header {
+      position: fixed;
+      top: 0;
+      left: 0;
+      right: 0;
+      z-index: 200;
+      padding: 1.5rem 2rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      transition: background 0.5s cubic-bezier(0.16, 1, 0.3, 1),
+                  padding 0.4s cubic-bezier(0.16, 1, 0.3, 1),
+                  box-shadow 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .site-header.transparent {
+      background: transparent;
+    }
+
+    .site-header.solid {
+      background: #EAE6DF;
+      padding: 1rem 2rem;
+      box-shadow: 0 1px 0 rgba(28, 27, 26, 0.08);
+    }
+
+    .site-header.transparent .header-logo-text,
+    .site-header.transparent .header-cta {
+      color: #fff;
+    }
+    .site-header.transparent .header-cta {
+      border-color: rgba(255, 255, 255, 0.5);
+    }
+    .site-header.transparent .hamburger span {
+      background: #fff;
+    }
+    .site-header.transparent .header-logo-icon {
+      filter: brightness(0) invert(1);
+    }
+
+    .site-header.solid .header-logo-text {
+      color: #1C1B1A;
+    }
+    .site-header.solid .header-cta {
+      color: #1C1B1A;
+      border-color: rgba(28, 27, 26, 0.3);
+    }
+    .site-header.solid .hamburger span {
+      background: #1C1B1A;
+    }
+    .site-header.solid .header-logo-icon {
+      filter: none;
+    }
+
+    /* Hamburger */
+    .hamburger {
+      width: 28px;
+      height: 20px;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      cursor: none;
+      background: none;
+      border: none;
+      padding: 0;
+      position: relative;
+      z-index: 110;
+    }
+
+    .hamburger span {
+      display: block;
+      width: 100%;
+      height: 1px;
+      transition: background 0.4s ease, transform 0.4s ease, opacity 0.4s ease;
+    }
+
+    .hamburger.active span:nth-child(1) {
+      transform: translateY(9.5px) rotate(45deg);
+      background: #1C1B1A !important;
+    }
+    .hamburger.active span:nth-child(2) {
+      opacity: 0;
+    }
+    .hamburger.active span:nth-child(3) {
+      transform: translateY(-9.5px) rotate(-45deg);
+      background: #1C1B1A !important;
+    }
+
+    .site-header.nav-open {
+      background: transparent !important;
+      box-shadow: none !important;
+    }
+
+    .site-header.nav-open .header-logo,
+    .site-header.nav-open .header-cta {
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.3s ease;
+    }
+
+    /* Header Logo */
+    .header-logo {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      text-decoration: none;
+    }
+
+    .header-logo-icon {
+      height: 44px;
+      width: auto;
+      transition: filter 0.4s ease;
+    }
+
+    .header-logo-text {
+      font-family: 'Instrument Serif', serif;
+      font-size: 1.25rem;
+      letter-spacing: 0.01em;
+      transition: color 0.4s ease;
+    }
+
+    /* Header CTA */
+    .header-cta {
+      font-family: 'Manrope', sans-serif;
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      text-decoration: none;
+      padding: 0.65rem 1.5rem;
+      border: 1px solid;
+      transition: color 0.4s ease, border-color 0.4s ease, background 0.3s ease;
+      display: inline-block;
+    }
+
+    .header-cta:hover {
+      background: rgba(107, 127, 78, 0.1);
+      border-color: #6B7F4E;
+      color: #6B7F4E;
+    }
+
+    /* ─── Mobile Nav Overlay ───────────────────────────── */
+    .nav-overlay {
+      position: fixed;
+      inset: 0;
+      background: #F4F1EB;
+      z-index: 105;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      gap: 2rem;
+      opacity: 0;
+      pointer-events: none;
+      transition: opacity 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .nav-overlay.open {
+      opacity: 1;
+      pointer-events: all;
+    }
+
+    .nav-overlay a {
+      font-family: 'Instrument Serif', serif;
+      font-size: clamp(2rem, 5vw, 3.5rem);
+      color: #1C1B1A;
+      text-decoration: none;
+      opacity: 0;
+      transform: translateY(20px);
+      transition: opacity 0.4s ease, transform 0.4s ease, color 0.3s ease;
+    }
+
+    .nav-overlay.open a {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    .nav-overlay a:hover {
+      color: #6B7F4E;
+    }
+
+    .nav-overlay.open a:nth-child(1) { transition-delay: 0.1s; }
+    .nav-overlay.open a:nth-child(2) { transition-delay: 0.15s; }
+    .nav-overlay.open a:nth-child(3) { transition-delay: 0.2s; }
+    .nav-overlay.open a:nth-child(4) { transition-delay: 0.25s; }
+    .nav-overlay.open a:nth-child(5) { transition-delay: 0.3s; }
+    .nav-overlay.open a:nth-child(6) { transition-delay: 0.35s; }
+
+    /* ─── Page Header ──────────────────────────────────── */
+    .page-header {
+      background: #F4F1EB;
+      padding: clamp(8rem, 12vw, 12rem) clamp(1.5rem, 4vw, 4rem) clamp(4rem, 6vw, 6rem);
+      position: relative;
+      z-index: 2;
+      text-align: center;
+    }
+
+    .page-header h1 {
+      font-family: 'Instrument Serif', serif;
+      font-size: clamp(2.5rem, 6vw, 5rem);
+      font-weight: 400;
+      line-height: 1.1;
+      color: #1C1B1A;
+      max-width: 800px;
+      margin: 0 auto;
+    }
+
+    .page-header .subtitle {
+      font-family: 'Manrope', sans-serif;
+      font-size: 1rem;
+      line-height: 1.7;
+      color: #827C75;
+      max-width: 560px;
+      margin: 1.5rem auto 0;
+    }
+
+    /* ─── Section Labels ───────────────────────────────── */
+    .section-label {
+      font-family: 'Manrope', sans-serif;
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: #827C75;
+      margin-bottom: 1.5rem;
+    }
+
+    /* ─── Ghost Button ─────────────────────────────────── */
+    .ghost-btn {
+      font-family: 'Manrope', sans-serif;
+      font-size: 11px;
+      font-weight: 500;
+      letter-spacing: 0.15em;
+      text-transform: uppercase;
+      text-decoration: none;
+      color: #1C1B1A;
+      padding: 0.75rem 2rem;
+      border: 1px solid rgba(28, 27, 26, 0.25);
+      display: inline-block;
+      transition: border-color 0.3s ease, background 0.3s ease, color 0.3s ease;
+    }
+
+    .ghost-btn:hover {
+      border-color: #6B7F4E;
+      background: rgba(107, 127, 78, 0.08);
+      color: #6B7F4E;
+    }
+
+    /* ─── Image Filter ─────────────────────────────────── */
+    .img-warm {
+      filter: grayscale(30%) sepia(10%) contrast(1.05) brightness(0.95);
+      transition: filter 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .img-warm:hover {
+      filter: grayscale(0%) sepia(0%) contrast(1) brightness(1);
+    }
+
+    /* ─── Image Reveal ─────────────────────────────────── */
+    .img-reveal {
+      clip-path: inset(100% 0 0 0);
+      will-change: clip-path;
+    }
+
+    /* ─── Content Sections ─────────────────────────────── */
+    .content-section {
+      position: relative;
+      z-index: 2;
+      padding: clamp(4rem, 10vw, 10rem) clamp(1.5rem, 4vw, 4rem);
+    }
+
+    .content-section .section-inner {
+      max-width: 1280px;
+      margin: 0 auto;
+    }
+
+    /* ─── Practice Grid ────────────────────────────────── */
+    .practice-grid {
+      display: grid;
+      grid-template-columns: 7fr 5fr;
+      gap: clamp(2rem, 5vw, 6rem);
+      align-items: center;
+    }
+
+    .practice-text h2 {
+      font-family: 'Instrument Serif', serif;
+      font-size: clamp(2rem, 4vw, 3.2rem);
+      font-weight: 400;
+      line-height: 1.15;
+      margin-bottom: 1.5rem;
+    }
+
+    .practice-text p {
+      font-size: 1rem;
+      line-height: 1.7;
+      color: #827C75;
+      margin-bottom: 1.5rem;
+    }
+
+    .practice-divider {
+      width: 60px;
+      height: 2px;
+      background: #6B7F4E;
+      margin: 1.5rem 0;
+    }
+
+    .practice-image-wrap {
+      position: relative;
+    }
+
+    .practice-image {
+      border-radius: 2rem;
+      width: 100%;
+      height: auto;
+      aspect-ratio: 4 / 5;
+      object-fit: cover;
+    }
+
+    .image-quote {
+      position: absolute;
+      bottom: 2rem;
+      left: -2rem;
+      right: 2rem;
+      background: rgba(28, 27, 26, 0.9);
+      color: #F4F1EB;
+      padding: 1.5rem 2rem;
+      font-family: 'Instrument Serif', serif;
+      font-style: italic;
+      font-size: 1.1rem;
+      line-height: 1.5;
+      border-radius: 0.5rem;
+    }
+
+    /* ─── Value Cards ──────────────────────────────────── */
+    .values-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 1.5rem;
+    }
+
+    .value-card {
+      background: #F4F1EB;
+      padding: 2.5rem;
+      border-top: 3px solid transparent;
+      transition: transform 0.4s cubic-bezier(0.16, 1, 0.3, 1),
+                  box-shadow 0.4s cubic-bezier(0.16, 1, 0.3, 1),
+                  border-color 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    .value-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 20px 60px rgba(0, 0, 0, 0.1);
+      border-top-color: #6B7F4E;
+    }
+
+    .value-card .card-label {
+      font-family: 'Manrope', sans-serif;
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: #827C75;
+      margin-bottom: 1rem;
+    }
+
+    .value-card h3 {
+      font-family: 'Instrument Serif', serif;
+      font-size: 1.6rem;
+      font-weight: 400;
+      line-height: 1.25;
+      color: #1C1B1A;
+      margin-bottom: 1rem;
+    }
+
+    .value-card p {
+      font-size: 0.95rem;
+      line-height: 1.65;
+      color: #827C75;
+    }
+
+    /* ─── Acknowledgement Section ──────────────────────── */
+    .ack-section {
+      background: #fff;
+      position: relative;
+      z-index: 2;
+      padding: clamp(4rem, 8vw, 8rem) clamp(1.5rem, 4vw, 4rem);
+      text-align: center;
+    }
+
+    .ack-section .ack-inner {
+      max-width: 720px;
+      margin: 0 auto;
+    }
+
+    .ack-section h2 {
+      font-family: 'Instrument Serif', serif;
+      font-size: clamp(1.8rem, 3vw, 2.5rem);
+      font-weight: 400;
+      line-height: 1.2;
+      color: #1C1B1A;
+      margin-bottom: 2rem;
+    }
+
+    .ack-section p {
+      font-size: 1rem;
+      line-height: 1.8;
+      color: #827C75;
+      margin-bottom: 1.5rem;
+    }
+
+    .flag-representation {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0;
+      margin: 2.5rem auto 0;
+      width: 120px;
+      height: 72px;
+      border-radius: 6px;
+      overflow: hidden;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.08);
+    }
+
+    .flag-top {
+      width: 100%;
+      height: 50%;
+      background: #1C1B1A;
+      position: relative;
+    }
+
+    .flag-bottom {
+      width: 100%;
+      height: 50%;
+      background: #CC0000;
+      position: relative;
+    }
+
+    .flag-circle {
+      width: 28px;
+      height: 28px;
+      background: #FFCD00;
+      border-radius: 50%;
+      position: absolute;
+      left: 50%;
+      top: 100%;
+      transform: translate(-50%, -50%);
+      z-index: 1;
+    }
+
+    /* ─── Footer ───────────────────────────────────────── */
+    .site-footer {
+      background: #1C1B1A;
+      color: rgba(255, 255, 255, 0.7);
+      padding: clamp(3rem, 8vw, 6rem) clamp(1.5rem, 4vw, 4rem) 2rem;
+      position: relative;
+      z-index: 2;
+    }
+
+    .footer-top {
+      max-width: 1280px;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 2fr 1fr 1fr;
+      gap: 3rem;
+      padding-bottom: 3rem;
+      border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    .footer-brand .footer-logo {
+      display: flex;
+      align-items: center;
+      gap: 0.75rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .footer-brand .footer-logo img {
+      height: 36px;
+      filter: brightness(0) invert(1);
+    }
+
+    .footer-brand .footer-logo span {
+      font-family: 'Instrument Serif', serif;
+      font-size: 1.15rem;
+      color: #fff;
+    }
+
+    .footer-brand p {
+      font-size: 0.9rem;
+      line-height: 1.7;
+      color: rgba(255, 255, 255, 0.5);
+      max-width: 380px;
+    }
+
+    .footer-col h4 {
+      font-family: 'Manrope', sans-serif;
+      font-size: 10px;
+      font-weight: 600;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: rgba(255, 255, 255, 0.35);
+      margin-bottom: 1.25rem;
+    }
+
+    .footer-col ul {
+      list-style: none;
+    }
+
+    .footer-col li {
+      margin-bottom: 0.65rem;
+    }
+
+    .footer-col a {
+      font-size: 0.9rem;
+      color: rgba(255, 255, 255, 0.6);
+      text-decoration: none;
+      transition: color 0.3s ease;
+    }
+
+    .footer-col a:hover {
+      color: #fff;
+    }
+
+    .footer-col a.current {
+      color: #fff;
+      font-weight: 600;
+    }
+
+    .footer-bottom {
+      max-width: 1280px;
+      margin: 0 auto;
+      padding-top: 2rem;
+    }
+
+    .acknowledgement {
+      font-size: 0.8rem;
+      line-height: 1.7;
+      color: rgba(255, 255, 255, 0.35);
+      margin-bottom: 1.5rem;
+      max-width: 800px;
+    }
+
+    .footer-legal {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 1rem;
+      font-size: 0.8rem;
+      color: rgba(255, 255, 255, 0.3);
+    }
+
+    .footer-legal a {
+      color: rgba(255, 255, 255, 0.4);
+      text-decoration: none;
+      transition: color 0.3s ease;
+    }
+
+    .footer-legal a:hover {
+      color: rgba(255, 255, 255, 0.7);
+    }
+
+    /* ─── Fade-in animation class ──────────────────────── */
+    .fade-up {
+      opacity: 0;
+      transform: translateY(30px);
+      will-change: opacity, transform;
+    }
+
+    /* ─── Responsive ───────────────────────────────────── */
+    @media (max-width: 1024px) {
+      .practice-grid {
+        grid-template-columns: 1fr;
+        gap: 2.5rem;
+      }
+
+      .practice-image-wrap {
+        order: -1;
+      }
+
+      .image-quote {
+        left: 1rem;
+        right: 1rem;
+        bottom: 1.5rem;
+      }
+
+      .values-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .footer-top {
+        grid-template-columns: 1fr;
+        gap: 2.5rem;
+      }
+    }
+
+    @media (max-width: 768px) {
+      .site-header {
+        padding: 1rem 1.25rem;
+      }
+
+      .header-cta {
+        font-size: 10px;
+        padding: 0.5rem 1rem;
+      }
+
+      .header-logo-text {
+        font-size: 1rem;
+      }
+
+      .header-logo-icon {
+        height: 32px;
+      }
+
+      .footer-legal {
+        flex-direction: column;
+        align-items: flex-start;
+      }
+    }
+
+    /* ─── Reduced Motion ───────────────────────────────── */
+    @media (prefers-reduced-motion: reduce) {
+      *, *::before, *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+      }
+      .fade-up {
+        opacity: 1 !important;
+        transform: none !important;
+      }
+      .img-reveal {
+        clip-path: none !important;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Noise Overlay -->
+  <svg class="noise-overlay" width="100%" height="100%">
+    <filter id="noiseFilter">
+      <feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="4" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+    <rect width="100%" height="100%" filter="url(#noiseFilter)"/>
+  </svg>
+
+  <!-- Giant Background Typography -->
+  <div class="bg-text" aria-hidden="true">ABOUT</div>
+
+  <!-- Decorative Markers -->
+  <div class="deco-plus" aria-hidden="true">+</div>
+  <div class="deco-star" aria-hidden="true">✳</div>
+
+  <!-- Custom Cursor -->
+  <div class="cursor-dot" aria-hidden="true"></div>
+  <div class="cursor-ring" aria-hidden="true"><span class="cursor-ring-text">View</span></div>
+
+  <!-- ═══ Header ═══ -->
+  <header class="site-header solid" role="banner">
+    <button class="hamburger" aria-label="Open navigation menu" aria-expanded="false">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+
+    <a href="./" class="header-logo" aria-label="Inner Alignment Psychology — Home">
+      <img src="./assets/logo-icon.svg" alt="" class="header-logo-icon" width="44" height="44">
+      <span class="header-logo-text">Inner Alignment</span>
+    </a>
+
+    <a href="./contact.html" class="header-cta">Get in Touch</a>
+  </header>
+
+  <!-- ═══ Mobile Nav Overlay ═══ -->
+  <nav class="nav-overlay" role="navigation" aria-label="Main navigation">
+    <a href="./">Home</a>
+    <a href="./about.html">About</a>
+    <a href="./therapies.html">Therapies</a>
+    <a href="./fees.html">Fees</a>
+    <a href="./contact.html">Contact</a>
+  </nav>
+
+  <!-- ═══ Page Header ═══ -->
+  <section class="page-header" aria-label="Page introduction">
+    <p class="section-label fade-up" style="color: #6B7F4E;">INTRODUCTION</p>
+    <h1 class="fade-up">About Ann-Marie</h1>
+    <p class="subtitle fade-up">A trauma-informed space for personal reclamation and psychological alignment.</p>
+  </section>
+
+  <main>
+    <!-- ═══ Section 1: The Practice ═══ -->
+    <section class="content-section" style="background: #F4F1EB;" aria-label="The Practice">
+      <div class="section-inner">
+        <div class="practice-grid">
+          <div class="practice-text">
+            <p class="section-label fade-up">The Practice</p>
+            <h2 class="fade-up">My Approach to <em style="font-style:italic;">Healing</em></h2>
+            <div class="practice-divider fade-up"></div>
+            <p class="fade-up">
+              I believe that healing is not a linear process—it is a deeply personal journey that unfolds in its own time. My practice is grounded in evidence-based therapies, drawing on modalities such as acceptance and commitment therapy, cognitive behavioural therapy, and somatic experiencing. Each of these is woven together to create a framework that honours your unique needs and story.
+            </p>
+            <p class="fade-up">
+              Collaboration sits at the heart of everything I do. I see therapy as a partnership—one built on trust, mutual respect, and a shared commitment to your wellbeing. Rather than prescribing a rigid approach, I meet you where you are and together we explore what alignment looks like for you.
+            </p>
+            <p class="fade-up">
+              I also integrate somatic awareness into my work, recognising that the body holds wisdom that the mind alone cannot access. By honouring the connection between psychological experience and physical sensation, we can move toward a more complete understanding of ourselves—one that fosters lasting change and genuine resilience.
+            </p>
+            <a href="./therapies.html" class="ghost-btn fade-up">View My Therapies</a>
+          </div>
+          <div class="practice-image-wrap">
+            <img
+              src="./assets/about-room.jpg"
+              alt="A warm therapy room with natural light and comfortable seating"
+              class="practice-image img-warm img-reveal"
+            >
+            <div class="image-quote fade-up">
+              "Healing begins the moment you feel seen."
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ Section 2: Values ═══ -->
+    <section class="content-section" style="background: #EAE6DF;" aria-label="Values">
+      <div class="section-inner">
+        <div style="text-align: center; margin-bottom: 3.5rem;">
+          <p class="section-label fade-up">Core Values</p>
+          <h2 class="fade-up" style="font-family: 'Instrument Serif', serif; font-size: clamp(2rem, 4vw, 3.2rem); font-weight: 400; line-height: 1.15;">The Pillars of My <em style="font-style:italic;">Work</em></h2>
+        </div>
+        <div class="values-grid">
+          <article class="value-card fade-up">
+            <p class="card-label">01</p>
+            <h3>Integrity</h3>
+            <p>Every interaction is built on honesty and ethical practice. I hold myself to the highest professional standards while maintaining genuine warmth, ensuring the therapeutic space remains safe, boundaried, and trustworthy.</p>
+          </article>
+          <article class="value-card fade-up">
+            <p class="card-label">02</p>
+            <h3>Empathy</h3>
+            <p>True understanding requires more than listening—it asks us to be fully present. I bring deep empathy to every session, meeting you without judgement and honouring the courage it takes to share your inner world.</p>
+          </article>
+          <article class="value-card fade-up">
+            <p class="card-label">03</p>
+            <h3>Empowerment</h3>
+            <p>My aim is not to create dependency but to cultivate your own inner resources. Therapy is a collaborative process of building awareness, reclaiming agency, and reconnecting with the strength that already exists within you.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══ Section 3: Acknowledgement of Country ═══ -->
+    <section class="ack-section" aria-label="Acknowledgement of Country">
+      <div class="ack-inner">
+        <p class="section-label fade-up" style="color: #6B7F4E;">Acknowledgement</p>
+        <h2 class="fade-up">Acknowledgement of Country</h2>
+        <p class="fade-up">
+          Inner Alignment Psychology operates on the traditional lands of the Turrbal and Jagera peoples. I acknowledge their continuing connection to land, waters, and community, and pay my deepest respects to Elders past, present, and emerging.
+        </p>
+        <p class="fade-up">
+          Sovereignty was never ceded. I am committed to walking gently on this land and contributing to a future that honours First Nations wisdom and knowledge.
+        </p>
+        <div class="flag-representation fade-up" aria-label="Aboriginal flag representation">
+          <div style="width: 100%; height: 100%; display: flex; flex-direction: column; position: relative;">
+            <div class="flag-top"></div>
+            <div class="flag-bottom"></div>
+            <div class="flag-circle"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ═══ Footer ═══ -->
+  <footer class="site-footer" role="contentinfo">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <img src="./assets/logo-icon.svg" alt="" width="36" height="36">
+          <span>Inner Alignment</span>
+        </div>
+        <p>Whole-person therapy honouring the connection between mind, body, and lived experience.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Navigate</h4>
+        <ul>
+          <li><a href="./">Home</a></li>
+          <li><a href="./about.html" class="current">About</a></li>
+          <li><a href="./therapies.html">Therapies</a></li>
+          <li><a href="./fees.html">Fees</a></li>
+          <li><a href="./contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Connect</h4>
+        <ul>
+          <li><a href="./contact.html">Book a Session</a></li>
+          <li><a href="mailto:hello@inneralignment.com.au">hello@inneralignment.com.au</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p class="acknowledgement">
+        Inner Alignment Psychology acknowledges the Traditional Custodians of the land on which we practise, the Turrbal and Jagera peoples. We pay our respects to Elders past, present, and emerging, and recognise their continuing connection to land, waters, and community.
+      </p>
+      <div class="footer-legal">
+        <span>&copy; 2025 Inner Alignment Psychology</span>
+        <a href="https://lekker.design" target="_blank" rel="noopener noreferrer">Created by lekker.design</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ═══ Scripts ═══ -->
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/ScrollTrigger.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/split-type@0.3.4/umd/index.min.js"></script>
+
+  <script>
+    (function() {
+      'use strict';
+
+      // ─── Register GSAP Plugins ───
+      gsap.registerPlugin(ScrollTrigger);
+
+      // ─── Custom Cursor ───
+      const dot = document.querySelector('.cursor-dot');
+      const ring = document.querySelector('.cursor-ring');
+      const isTouchDevice = 'ontouchstart' in window || navigator.maxTouchPoints > 0;
+
+      if (!isTouchDevice && dot && ring) {
+        const xDot = gsap.quickTo(dot, 'left', { duration: 0.15, ease: 'power3.out' });
+        const yDot = gsap.quickTo(dot, 'top', { duration: 0.15, ease: 'power3.out' });
+        const xRing = gsap.quickTo(ring, 'left', { duration: 0.4, ease: 'power3.out' });
+        const yRing = gsap.quickTo(ring, 'top', { duration: 0.4, ease: 'power3.out' });
+
+        document.addEventListener('mousemove', function(e) {
+          xDot(e.clientX);
+          yDot(e.clientY);
+          xRing(e.clientX);
+          yRing(e.clientY);
+        });
+
+        // Expand on interactive elements
+        const interactives = document.querySelectorAll('a, button, .ghost-btn, .header-cta, .card-link, .value-card');
+        interactives.forEach(function(el) {
+          el.addEventListener('mouseenter', function() {
+            ring.classList.add('expanded');
+          });
+          el.addEventListener('mouseleave', function() {
+            ring.classList.remove('expanded');
+          });
+        });
+
+        // Image hover — solid charcoal ring with "VIEW" text
+        const images = document.querySelectorAll('.practice-image');
+        images.forEach(function(img) {
+          img.addEventListener('mouseenter', function() {
+            ring.classList.add('image-hover');
+            ring.classList.remove('expanded');
+          });
+          img.addEventListener('mouseleave', function() {
+            ring.classList.remove('image-hover');
+          });
+        });
+      }
+
+      // ─── Inner Page: Always Solid Header ───
+      const header = document.querySelector('.site-header');
+      if (header) {
+        header.classList.add('solid');
+        header.classList.remove('transparent');
+      }
+
+      // ─── Hamburger Menu ───
+      const hamburger = document.querySelector('.hamburger');
+      const navOverlay = document.querySelector('.nav-overlay');
+
+      hamburger.addEventListener('click', function() {
+        const isOpen = navOverlay.classList.contains('open');
+        if (isOpen) {
+          navOverlay.classList.remove('open');
+          hamburger.classList.remove('active');
+          header.classList.remove('nav-open');
+          hamburger.setAttribute('aria-expanded', 'false');
+          document.body.style.overflow = '';
+        } else {
+          navOverlay.classList.add('open');
+          hamburger.classList.add('active');
+          header.classList.add('nav-open');
+          hamburger.setAttribute('aria-expanded', 'true');
+          document.body.style.overflow = 'hidden';
+        }
+      });
+
+      // Close nav on link click
+      navOverlay.querySelectorAll('a').forEach(function(link) {
+        link.addEventListener('click', function() {
+          navOverlay.classList.remove('open');
+          hamburger.classList.remove('active');
+          header.classList.remove('nav-open');
+          hamburger.setAttribute('aria-expanded', 'false');
+          document.body.style.overflow = '';
+        });
+      });
+
+      // ─── Giant Background Text Parallax ───
+      gsap.to('.bg-text', {
+        yPercent: -30,
+        ease: 'none',
+        scrollTrigger: {
+          trigger: 'body',
+          start: 'top top',
+          end: 'bottom bottom',
+          scrub: true
+        }
+      });
+
+      // ─── Image Reveals ───
+      document.querySelectorAll('.img-reveal').forEach(function(img) {
+        gsap.to(img, {
+          clipPath: 'inset(0% 0 0 0)',
+          duration: 1.2,
+          ease: 'power3.inOut',
+          scrollTrigger: {
+            trigger: img,
+            start: 'top 80%',
+            end: 'top 40%',
+            toggleActions: 'play none none none'
+          }
+        });
+      });
+
+      // ─── Section Fade-Ins ───
+      document.querySelectorAll('.fade-up').forEach(function(el) {
+        gsap.to(el, {
+          opacity: 1,
+          y: 0,
+          duration: 0.9,
+          ease: 'power3.out',
+          scrollTrigger: {
+            trigger: el,
+            start: 'top 85%',
+            toggleActions: 'play none none none'
+          }
+        });
+      });
+
+    })();
+  </script>
+
+</body>
+</html>
